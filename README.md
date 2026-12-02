@@ -1,3 +1,46 @@
+# Badminton Vision AI
+
+Phân tích video cầu lông từ camera cố định. Kết quả gồm video skeleton và tracking, quỹ đạo cầu, bản đồ sân, heatmap và dữ liệu chuyển động. Giao diện ưu tiên đánh đơn và hỗ trợ bố trí hai slot mỗi nửa sân cho đánh đôi.
+
+## Cài đặt trên Windows
+
+Từ gốc repo, dùng Python 3.11. Cài bản PyTorch CUDA 12.4 trước trên máy NVIDIA có driver phù hợp.
+
+```powershell
+py -3.11 -m venv .venv
+$LabPython = ".venv\Scripts\python.exe"
+& $LabPython -m pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
+& $LabPython -m pip install -r requirements.txt
+& $LabPython scripts/download_models.py
+& $LabPython -m streamlit run app.py --server.port 8518
+```
+
+Trên máy chỉ có CPU, thay `cu124` ở URL bằng `cpu`. Khi đường dẫn repo dài, dùng môi trường ngoài repo theo hướng dẫn Day18 ở phần dưới.
+
+## Sử dụng
+
+1. Mở trang Streamlit tại `http://127.0.0.1:8518` và tải MP4, AVI hoặc MOV. Có thể đặt clip được phép sử dụng trong `data/samples/` để chọn trực tiếp.
+2. Chọn khoảng thời gian, thiết bị và lớp video. Dùng **Tự động** cho góc broadcast nhìn rõ sân.
+3. Nếu đường viền lệch, chọn **Thủ công**, đánh dấu bốn góc biên đôi hoặc nhiều giao điểm ở cả hai nửa sân. `far` là phía xa phía trên ảnh, `near` là phía gần ở dưới ảnh. Xem đường fit trước khi bắt đầu.
+4. Xem video, heatmap và các đoạn quỹ đạo. Có thể tải từng tệp ở tab **Xuất dữ liệu**. Quãng đường và tốc độ người chơi dùng vị trí chân ước lượng theo mét. Tốc độ cầu dùng pixel/giây.
+
+CLI và kiểm tra:
+
+```powershell
+& $LabPython -m src.pipeline data/samples/match.mp4 --start 2 --stop 10 --output outputs/match
+& $LabPython -m scripts.verify_models data/samples/match.mp4 --at 2
+& $LabPython -m scripts.train_quality train
+& $LabPython -m scripts.train_quality test
+& $LabPython -m pytest -q
+& $LabPython -X utf8 verify.py
+```
+
+CLI nhận `--manual points.json` với JSON ánh xạ tên điểm chuẩn sang `[x, y]` pixel ảnh nguồn. Tên chuẩn ở `src/geometry.py`. `--config` cho phép ghi đè một phần cấu hình YAML mặc định.
+
+Đọc [báo cáo Day18](REPORT.md), [nghiên cứu model](docs/MODEL_RESEARCH.md), [kiến trúc](docs/ARCHITECTURE.md), [dữ liệu đầu ra](docs/DATA_SCHEMA.md), [benchmark](docs/BENCHMARK.md), [giới hạn](docs/LIMITATIONS.md) và [lộ trình](docs/ROADMAP.md).
+
+---
+
 # Lab N18 · App thị giác của riêng bạn
 
 **K5 · L3 · Track 4 · Day 18.** Làm cá nhân hoặc theo nhóm. Thời lượng trên lớp là 2 giờ.

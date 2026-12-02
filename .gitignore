@@ -6,3 +6,8 @@ runs/
 .env
 dataset/labels/*.cache
 /yolo26n.pt
+
+/models/*.pt
+/data/
+/outputs/
+/.streamlit/secrets.toml

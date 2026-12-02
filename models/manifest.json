@@ -1,0 +1,47 @@
+{
+  "player": {
+    "name": "YOLO11n Pose",
+    "version": "v8.3.0 assets",
+    "license": "AGPL-3.0",
+    "url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n-pose.pt",
+    "path": "models/yolo11n-pose.pt",
+    "input": 640,
+    "output": "COCO 17 joints and person boxes",
+    "devices": [
+      "cpu",
+      "cuda"
+    ],
+    "sha256": "869e83fcdffdc7371fa4e34cd8e51c838cc729571d1635e5141e3075e9319dc0"
+  },
+  "court": {
+    "name": "Huydinh1205 court pose",
+    "version": "main",
+    "license": "AGPL-3.0",
+    "url": "https://huggingface.co/Huydinh1205/court_yolo11n_pose/resolve/main/court_yolo11n_pose.pt",
+    "path": "models/court_yolo11n_pose.pt",
+    "input": 640,
+    "output": "30 court points",
+    "devices": [
+      "cpu",
+      "cuda"
+    ],
+    "sha256": "8d5ab588baf7dff05249b1c4c1173530783f92849b673f09f6d000921fe03f82"
+  },
+  "shuttle": {
+    "name": "TrackNetV3",
+    "version": "official checkpoint archive",
+    "license": "MIT",
+    "url": "https://drive.google.com/file/d/1CfzE87a0f6LhBp0kniSl1-89zaLCZ8cA/view",
+    "path": "models/TrackNet_best.pt",
+    "input": [
+      512,
+      288
+    ],
+    "output": "temporal shuttle heatmaps",
+    "devices": [
+      "cpu",
+      "cuda"
+    ],
+    "sha256": "df867641a02712b021f04548ff4b1208ddfdb47f629ab2094ceb978667e83b1a"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "source": "badminton_Japan_Open_2024.mp4",
+  "device": "cpu",
+  "frames": 120,
+  "width": 1920,
+  "height": 1080,
+  "source_fps": 30.06085070747056,
+  "source_frame_count": 494,
+  "source_duration_s": 16.433333,
+  "start_s": 2.0,
+  "clip_duration_s": 3.966667,
+  "elapsed_s": 22.64190360000066,
+  "processing_fps": 5.299907733906106,
+  "inference_s": {
+    "player": 8.354079500059015,
+    "court": 1.7244787000090582,
+    "shuttle": 9.067132900003344
+  },
+  "player_rows": 234,
+  "shuttle_detected": 114,
+  "peak_allocated_vram_mib": null,
+  "players": {
+    "2": {
+      "distance_m": 5.330189973115921,
+      "observed_s": 3.866667,
+      "moving_s": 3.5000009999999993,
+      "stationary_s": 0.3666660000000008,
+      "peak_mps": 3.462166762661716,
+      "mean_mps": 1.3784972880043513,
+      "zone_share": {
+        "rear": 0.6982758018727754,
+        "left": 0.6810345964625347,
+        "center": 0.5603448654875116,
+        "right": 0.31896540353746533,
+        "mid": 0.3017241981272246
+      },
+      "zone_entries": {
+        "mid": 4,
+        "rear": 3
+      }
+    },
+    "1": {
+      "distance_m": 5.937541685067117,
+      "observed_s": 3.4666650000000008,
+      "moving_s": 3.2000000000000006,
+      "stationary_s": 0.26666500000000015,
+      "peak_mps": 5.492973570110865,
+      "mean_mps": 1.71275323259303,
+      "zone_share": {
+        "mid": 0.7307694859468682,
+        "left": 0.7211544813242698,
+        "center": 0.5961539404586251,
+        "right": 0.2788455186757301,
+        "rear": 0.26923051405313186
+      },
+      "zone_entries": {
+        "mid": 1
+      }
+    }
+  },
+  "warnings": [],
+  "sampled_peak_rss_mib": 1308.88671875,
+  "gpu_device_mean_util_pct": null,
+  "gpu_util_samples": 0,
+  "rss_samples": 112
+}

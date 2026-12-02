@@ -1,0 +1,58 @@
+{
+  "source": "lowlight-720p.mp4",
+  "device": "cuda:0",
+  "frames": 60,
+  "width": 1280,
+  "height": 720,
+  "source_fps": 30.0,
+  "source_frame_count": 60,
+  "source_duration_s": 2.0,
+  "start_s": 0.0,
+  "clip_duration_s": 1.9666666666666666,
+  "elapsed_s": 5.193185399999493,
+  "processing_fps": 11.553602534584238,
+  "inference_s": {
+    "player": 1.123005000030389,
+    "court": 2.1446129999967525,
+    "shuttle": 0.6557947000110289
+  },
+  "player_rows": 109,
+  "shuttle_detected": 0,
+  "peak_allocated_vram_mib": 430.43310546875,
+  "players": {
+    "2": {
+      "distance_m": 2.7908858973532915,
+      "observed_s": 1.8666666666666665,
+      "moving_s": 1.6666666666666663,
+      "stationary_s": 0.20000000000000018,
+      "peak_mps": 3.5491280257701763,
+      "mean_mps": 1.495117445010692,
+      "zone_share": {
+        "rear": 1.0,
+        "left": 0.5535714285714286,
+        "center": 0.375,
+        "right": 0.44642857142857145
+      },
+      "zone_entries": {}
+    },
+    "1": {
+      "distance_m": 3.061358593404293,
+      "observed_s": 1.7000000000000002,
+      "moving_s": 1.6333333333333335,
+      "stationary_s": 0.06666666666666665,
+      "peak_mps": 3.9687426388263845,
+      "mean_mps": 1.8007991725907604,
+      "zone_share": {
+        "mid": 0.9803921568627451,
+        "left": 0.8627450980392155,
+        "center": 0.9803921568627451,
+        "right": 0.13725490196078446,
+        "rear": 0.01960784313725496
+      },
+      "zone_entries": {}
+    }
+  },
+  "warnings": [
+    "No shuttle detections in the selected interval."
+  ]
+}

@@ -1,0 +1,13 @@
+device: auto
+player_imgsz: 960
+court_imgsz: 640
+player_confidence: 0.10
+joint_confidence: 0.35
+court_confidence: 0.40
+shuttle_threshold: 0.50
+trail_seconds: 0.65
+court_check_seconds: 2.0
+players_per_half: 1
+max_speed_mps: 9.0
+max_gap_seconds: 0.25
+privacy_blur: true

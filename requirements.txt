@@ -1,0 +1,10 @@
+ultralytics==8.4.225
+streamlit==1.68.0
+streamlit-image-coordinates==0.4.1
+av==18.1.1
+gdown==6.5.2
+lap==0.5.14
+opencv-python==5.1.0.95
+PyYAML>=6,<7
+pytest>=8,<10
+psutil>=5.9,<9
